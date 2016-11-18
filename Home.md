@@ -1,0 +1,1 @@
+The idea is to query google cal for time spent by tag, like `#foo`.
